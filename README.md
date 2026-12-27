@@ -24,10 +24,6 @@ Liderança técnica em equipe de 3 profissionais de TI; atuação presencial (em
 * **Análise de vulnerabilidades e planejamento de upgrades:** análise de vulnerabilidades dos ativos da rede (estações de trabalho, servidor, access points e VPN utilizada por prestador de serviços terceirizado) e elaboração de orçamento completo de switches submetido ao financeiro para evolução futura da infraestrutura.
 * **Revisão de código e consultoria interna:** análise e validação de código de aplicação interna desenvolvida por colaborador, além de consultoria técnica aos chefes de setor em decisões como a escolha de um novo CRM e a melhoria e automação do processo de inventário.
 
-#### Iniciativas Iniciadas e em Planejamento
-* **Iniciadas (em andamento):** implantação de ambiente de monitoramento com **CheckMK** e testes de **RustDesk** com servidor *self-hosted* para substituição do AnyDesk gratuito.
-* **Em fase de planejamento:** estruturação de cofre de senhas corporativo **Vaultwarden** *self-hosted*, pendente de execução em produção.
-
 ---
 
 ### Competências Técnicas
